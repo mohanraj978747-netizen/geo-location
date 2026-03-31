@@ -1,13 +1,10 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { LocationComponent } from './location/location.component';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  imports: [LocationComponent],   // ⭐ IMPORT CHILD
+  template: `<app-location></app-location>`
 })
-export class AppComponent {
-  title = 'geo-location-app';
-}
+export class AppComponent {}
